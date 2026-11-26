@@ -1,0 +1,466 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Convite Caleb Davi</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bangers&family=Nunito:wght@600;800;900&display=swap" rel="stylesheet">
+<style>
+/* VOICE: festa infantil de herói — alegre, barulhento, gibi
+   IDEA: um gibi que se abre: teia disparada, onomatopeias, a página rasga
+   PICTURE: cidade à noite + teia ao vivo + herói balançando na teia + estouro "4"
+   COLOUR and TYPE: vermelho herói, azul noite, amarelo onomatopeia; Bangers + Nunito
+   LAYOUT: uma coluna de celular, um objeto por tela, botões grandes no polegar */
+:root{color-scheme:light;--red:#d7141f;--red2:#8f0a14;--blue:#0f2a8a;--night:#0a1440;--yel:#ffd21f;--ink:#121212;--paper:#fff}
+*{box-sizing:border-box;min-width:0;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;min-height:100%}
+body{font:16px/1.5 Nunito,system-ui,sans-serif;color:var(--ink);background:var(--night);overflow-x:clip;user-select:none;-webkit-user-select:none}
+.app{position:relative;max-width:460px;min-height:100svh;margin:0 auto;overflow:hidden;
+  background:radial-gradient(rgba(0,0,0,.16) 1.3px,transparent 1.7px) 0 0/11px 11px,linear-gradient(170deg,var(--red) 0%,#b20f1b 55%,var(--red2) 100%)}
+.quake{animation:quake .45s linear}
+@keyframes quake{20%{transform:translate(-8px,5px)}40%{transform:translate(7px,-6px)}60%{transform:translate(-5px,-4px)}80%{transform:translate(4px,5px)}}
+.sky{position:absolute;inset:auto 0 0 0;height:34%;pointer-events:none}
+.sky svg{width:100%;height:100%;display:block}
+.cornerweb{position:absolute;width:150px;height:150px;opacity:.55;pointer-events:none}
+.cornerweb.tl{top:0;left:0}.cornerweb.tr{top:0;right:0;transform:scaleX(-1)}
+/* heróis: slot que aceita imagem ou mascote */
+.hero{position:absolute;z-index:3;pointer-events:none;transform-origin:top center}
+.hero .line{position:absolute;left:50%;top:0;width:2px;background:#fff;transform:translateX(-50%)}
+.hero .fig{position:absolute;left:50%;transform:translateX(-50%)}
+.hero .fig img,.hero .fig svg{width:100%;height:auto;display:block;filter:drop-shadow(3px 4px 0 rgba(0,0,0,.35))}
+.hang{top:0;right:6%;width:90px;height:230px}
+.hang .line{height:120px}.hang .fig{top:110px;width:90px}
+.hang .fig{transform:translateX(-50%) rotate(180deg)}
+.hang.on{animation:drop 1.1s cubic-bezier(.3,1.6,.5,1) .3s backwards,bob 3s ease-in-out 1.4s infinite}
+@keyframes drop{from{transform:translateY(-260px)}}
+@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(14px)}}
+.swing{top:0;left:-4%;width:120px;height:290px}
+.swing .line{height:170px}.swing .fig{top:160px;width:110px}
+.swing.on{animation:swing 2.4s cubic-bezier(.3,.6,.4,1) .9s backwards,sway 4s ease-in-out 3.3s infinite}
+@keyframes swing{0%{transform:rotate(-75deg)}30%{transform:rotate(28deg)}55%{transform:rotate(-14deg)}78%{transform:rotate(7deg)}100%{transform:rotate(0)}}
+@keyframes sway{0%,100%{transform:rotate(0)}50%{transform:rotate(5deg)}}
+.jump .fig{animation:hop .5s cubic-bezier(.2,1.6,.4,1)}
+@keyframes hop{50%{margin-top:-26px}}
+.screen{position:relative;z-index:2;min-height:100svh;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:150px 20px 120px;text-align:center}
+#s1{padding-top:110px}
+.hidden{display:none}
+.kicker{font:900 15px Nunito;color:#fff;background:var(--blue);padding:6px 14px;border-radius:999px;border:3px solid var(--ink);box-shadow:3px 3px 0 var(--ink)}
+.h1{font-family:Bangers,Impact,sans-serif;font-weight:400;letter-spacing:1.5px;color:#fff;font-size:clamp(46px,14vw,64px);line-height:1;margin:14px 0 4px;-webkit-text-stroke:2px var(--ink);text-shadow:4px 4px 0 var(--ink);text-wrap:balance}
+.sub{color:#fff;font-weight:800;font-size:18px;margin:0 0 26px;text-shadow:0 2px 0 rgba(0,0,0,.35)}
+.env{position:relative;width:min(290px,80vw);aspect-ratio:3/2;border:4px solid var(--ink);border-radius:14px;box-shadow:6px 6px 0 var(--ink);cursor:pointer;background:linear-gradient(155deg,#fff 50%,#eef1ff 50%);animation:float 2.6s ease-in-out infinite}
+.env::before{content:"";position:absolute;inset:0;background:var(--blue);clip-path:polygon(0 0,100% 0,50% 58%);border-radius:10px 10px 0 0}
+.env .webseal{position:absolute;left:50%;top:58%;width:86px;height:86px;transform:translate(-50%,-50%);border-radius:50%;background:var(--red);border:4px solid var(--ink);display:grid;place-items:center}
+.env .webseal svg{width:70px;height:70px}
+@keyframes float{50%{transform:translateY(-8px) rotate(-1.5deg)}}
+.env.shake{animation:shake .3s linear 3}
+@keyframes shake{25%{transform:rotate(-5deg) scale(1.03)}50%{transform:rotate(4deg)}75%{transform:rotate(-3deg) scale(1.03)}}
+.cta{margin-top:30px;font:400 28px Bangers,Impact,sans-serif;letter-spacing:1.5px;color:var(--ink);background:var(--yel);border:4px solid var(--ink);border-radius:16px;padding:12px 30px;min-height:60px;box-shadow:5px 5px 0 var(--ink);cursor:pointer;animation:pulse 1.4s ease-in-out infinite}
+.cta:active{transform:translate(3px,3px);box-shadow:2px 2px 0 var(--ink)}
+@keyframes pulse{50%{transform:scale(1.08) rotate(-2deg)}}
+.hint{color:#fff;opacity:.85;font-size:14px;font-weight:800;margin-top:12px}
+#fx,#conf{position:fixed;inset:0;pointer-events:none;width:100vw;height:100svh}
+#fx{z-index:20}#conf{z-index:19}
+#fx path{fill:none;stroke:#fff;stroke-linecap:round;stroke-dasharray:1;stroke-dashoffset:1;filter:drop-shadow(0 0 2px rgba(0,0,0,.5))}
+#fx .go path{transition:stroke-dashoffset .38s cubic-bezier(.2,.9,.3,1)}
+#fx .shots path{transition:stroke-dashoffset .2s ease-out}
+#fx .half{transition:transform .8s cubic-bezier(.6,0,.4,1),opacity .8s}
+.flash{position:fixed;inset:0;z-index:21;background:#fff;opacity:0;pointer-events:none;transition:opacity .12s}
+.boom{position:fixed;z-index:22;pointer-events:none;font:400 46px/1 Bangers,Impact,sans-serif;letter-spacing:2px;color:var(--yel);-webkit-text-stroke:2.5px var(--ink);text-shadow:4px 4px 0 var(--ink);white-space:nowrap;animation:boom .85s cubic-bezier(.2,1.6,.4,1) forwards}
+.boom.big{font-size:84px;color:#fff;text-shadow:6px 6px 0 var(--blue)}
+@keyframes boom{0%{transform:translate(-50%,-50%) rotate(var(--r)) scale(0)}35%{transform:translate(-50%,-50%) rotate(var(--r)) scale(1.2)}70%{opacity:1}100%{transform:translate(-50%,-50%) rotate(var(--r)) scale(1);opacity:0}}
+.tapweb{position:fixed;z-index:18;width:130px;height:130px;pointer-events:none;animation:tapweb .9s ease-out forwards}
+@keyframes tapweb{0%{transform:translate(-50%,-50%) scale(.1) rotate(-40deg);opacity:1}60%{opacity:1}100%{transform:translate(-50%,-50%) scale(1) rotate(0);opacity:0}}
+.snd{position:fixed;top:12px;right:max(12px,calc(50vw - 218px));z-index:30;width:46px;height:46px;border-radius:50%;border:3px solid var(--ink);background:var(--yel);box-shadow:2px 2px 0 var(--ink);cursor:pointer;display:grid;place-items:center;padding:0}
+.snd svg{width:24px;height:24px}.snd[aria-pressed=true] .w{display:none}.snd[aria-pressed=false] .x{display:none}
+.card{position:relative;width:100%;background:var(--paper);border:4px solid var(--ink);border-radius:22px;box-shadow:7px 7px 0 var(--ink);padding:26px 18px 22px;margin-top:8px}
+/* palco do herói central */
+.stage{position:relative;z-index:3;width:100%;height:330px;margin-bottom:-34px;pointer-events:auto}
+.halo{position:absolute;left:50%;top:6px;width:300px;height:300px;margin-left:-150px;animation:spin 18s linear infinite;opacity:0}
+.stage.on .halo{animation:halo .5s ease-out .9s forwards,spin 18s linear 1.4s infinite}
+@keyframes halo{from{opacity:0;transform:scale(.2)}to{opacity:1;transform:scale(1)}}
+@keyframes spin{to{transform:rotate(360deg)}}
+.boy{position:absolute;left:50%;bottom:0;height:316px;width:auto;margin-left:-79px;transform-origin:bottom center;filter:drop-shadow(4px 6px 0 rgba(0,0,0,.35));cursor:pointer;-webkit-user-drag:none}
+.stage.on .boy{animation:land .7s cubic-bezier(.5,0,.75,0) .3s backwards,squash .45s ease-out 1s,breathe 2.4s ease-in-out 1.6s infinite}
+@keyframes land{from{transform:translateY(-110vh) scale(.85,1.15)}}
+@keyframes squash{0%{transform:scale(1.18,.82)}50%{transform:scale(.94,1.06)}100%{transform:none}}
+@keyframes breathe{50%{transform:scale(1.015,.985)}}
+.boy.hop{animation:hop2 .55s cubic-bezier(.2,1.5,.4,1)!important}
+@keyframes hop2{0%{transform:scale(1.1,.9)}45%{transform:translateY(-46px) scale(.95,1.05) rotate(-4deg)}100%{transform:none}}
+.shadow{position:absolute;left:50%;bottom:-6px;width:150px;height:22px;margin-left:-75px;border-radius:50%;background:rgba(0,0,0,.35)}
+.stage.on .shadow{animation:shadow .7s ease-in .3s backwards}
+@keyframes shadow{from{transform:scale(.1);opacity:0}}
+.bubble{position:absolute;right:2%;top:18px;max-width:150px;background:#fff;border:3px solid var(--ink);border-radius:18px;padding:8px 12px;font:400 20px/1.05 Bangers,Impact,sans-serif;letter-spacing:.8px;color:var(--blue);box-shadow:3px 3px 0 var(--ink);opacity:0}
+.bubble::after{content:"";position:absolute;left:14px;bottom:-14px;border:8px solid transparent;border-top:10px solid var(--ink);border-left-width:4px}
+.stage.on .bubble{animation:bub .45s cubic-bezier(.2,1.6,.4,1) 1.5s forwards}
+.bubble.again{animation:bub .45s cubic-bezier(.2,1.6,.4,1) forwards!important}
+@keyframes bub{from{opacity:0;transform:scale(.3) rotate(-10deg)}to{opacity:1;transform:none}}
+.burst{position:absolute;left:3%;bottom:44px;width:104px;height:104px;opacity:0}
+.stage.on .burst{animation:bub .5s cubic-bezier(.2,1.6,.4,1) 1.25s forwards}
+.burst svg{position:absolute;inset:0;width:100%;height:100%;animation:spin 14s linear infinite}
+.burst b{position:absolute;inset:0;display:grid;place-items:center;font:400 60px/1 Bangers,Impact,sans-serif;color:#fff;-webkit-text-stroke:2.5px var(--ink);text-shadow:3px 3px 0 var(--ink);padding-top:4px}
+#s2{padding-top:24px}
+.name{font:400 clamp(44px,13vw,56px)/1 Bangers,Impact,sans-serif;letter-spacing:1.5px;color:var(--red);-webkit-text-stroke:1.5px var(--ink);text-shadow:3px 3px 0 var(--blue);margin:8px 0 0}
+.name span{display:inline-block}
+.show .name span{animation:letter .65s cubic-bezier(.2,1.8,.4,1) backwards;animation-delay:calc(350ms + var(--l)*70ms)}
+@keyframes letter{from{transform:translateY(-70px) rotate(-25deg) scale(.4);opacity:0}}
+.age{font:900 20px Nunito;color:var(--blue);margin:4px 0 12px}
+.msg{font-size:17px;font-weight:700;margin:0 auto 18px;max-width:30ch}
+.when{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10px;margin-bottom:12px}
+.tile{background:var(--blue);color:#fff;border:3px solid var(--ink);border-radius:14px;padding:10px 6px;box-shadow:3px 3px 0 var(--ink)}
+.tile small{display:block;font-size:13px;font-weight:800;opacity:.85}
+.tile strong{display:block;font:400 26px/1.1 Bangers,Impact,sans-serif;letter-spacing:1px;white-space:nowrap}
+.place{background:#fff4c2;border:3px solid var(--ink);border-radius:14px;padding:10px;font-weight:800;margin-bottom:16px}
+.place small{display:block;font-size:13px;color:#5a4a00}
+.clockt{font:400 22px Bangers,Impact,sans-serif;letter-spacing:1px;color:var(--red);margin:0 0 8px}
+.clock{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin-bottom:20px}
+.clock div{background:var(--red);color:#fff;border:3px solid var(--ink);border-radius:12px;padding:8px 2px 6px;box-shadow:3px 3px 0 var(--ink)}
+.clock span{display:block;font:400 32px/1 Bangers,Impact,sans-serif;letter-spacing:1px;font-variant-numeric:tabular-nums}
+.clock small{font-size:13px;font-weight:800}
+.btns{display:grid;gap:12px}
+.btn{display:flex;align-items:center;justify-content:center;gap:10px;min-height:58px;border:3px solid var(--ink);border-radius:16px;font:900 18px Nunito;text-decoration:none;color:var(--ink);box-shadow:4px 4px 0 var(--ink);cursor:pointer}
+.btn:active{transform:translate(3px,3px);box-shadow:1px 1px 0 var(--ink)}
+.btn:focus-visible,.cta:focus-visible,.snd:focus-visible{outline:4px solid var(--yel);outline-offset:3px}
+.btn svg{width:24px;height:24px;flex:none}
+.wa{background:#25d366}.map{background:var(--yel)}.cal{background:#fff}
+.tip{color:#fff;font:400 22px Bangers,Impact,sans-serif;letter-spacing:1px;margin:18px 0 0;text-shadow:2px 2px 0 var(--ink);animation:pulse 1.6s ease-in-out infinite}
+.replay{margin-top:6px;background:none;border:0;color:#fff;font:800 15px Nunito;text-decoration:underline;cursor:pointer;min-height:44px}
+.demo{font-size:13px;color:#fff;opacity:.8;margin:2px 0 0}
+.in>*{opacity:0;transform:translateY(24px) scale(.96)}
+.in.show>*{animation:pop .55s cubic-bezier(.2,1.4,.4,1) forwards;animation-delay:calc(var(--i)*90ms)}
+@keyframes pop{to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.in>*{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<div class="app" id="app">
+  <svg class="cornerweb tl" viewBox="0 0 150 150" aria-hidden="true"><g fill="none" stroke="#fff" stroke-width="1.6"><path d="M0 0L150 40M0 0L120 120M0 0L40 150"/><path d="M38 10Q30 28 32 32Q26 30 10 38"/><path d="M76 20Q60 55 64 64Q55 60 20 76"/><path d="M114 30Q92 82 96 96Q82 92 30 114"/></g></svg>
+  <svg class="cornerweb tr" viewBox="0 0 150 150" aria-hidden="true"><g fill="none" stroke="#fff" stroke-width="1.6"><path d="M0 0L150 40M0 0L120 120M0 0L40 150"/><path d="M38 10Q30 28 32 32Q26 30 10 38"/><path d="M76 20Q60 55 64 64Q55 60 20 76"/><path d="M114 30Q92 82 96 96Q82 92 30 114"/></g></svg>
+  <div class="sky" aria-hidden="true"><svg id="city" viewBox="0 0 460 200" preserveAspectRatio="xMidYMax slice"></svg></div>
+
+  <!-- herói que desce de cabeça para baixo (tela 1) -->
+  <div class="hero hang" id="heroHang" aria-hidden="true"><div class="line"></div><div class="fig"></div></div>
+  <!-- herói que entra balançando na teia (tela 2) -->
+  <div class="hero swing hidden" id="heroSwing" aria-hidden="true"><div class="line"></div><div class="fig"></div></div>
+
+  <button class="snd" id="snd" aria-pressed="true" aria-label="Som ligado">
+    <svg viewBox="0 0 24 24"><path fill="#121212" d="M4 9v6h4l5 4V5L8 9H4Z"/><path class="w" d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12" stroke="#121212" stroke-width="2" fill="none" stroke-linecap="round"/><path class="x" d="M16 9l5 6M21 9l-5 6" stroke="#121212" stroke-width="2.2" stroke-linecap="round"/></svg>
+  </button>
+
+  <section class="screen" id="s1">
+    <span class="kicker">Missão secreta para você!</span>
+    <h1 class="h1">Chamado de herói!</h1>
+    <p class="sub" id="hello">Você recebeu um convite especial</p>
+    <div class="env" id="env" role="button" tabindex="0" aria-label="Abrir o convite">
+      <div class="webseal"><svg viewBox="0 0 70 70" aria-hidden="true"><g fill="none" stroke="#fff" stroke-width="1.6"><path d="M35 3V67M3 35H67M12 12L58 58M58 12L12 58"/><path d="M35 12L43 19L51 27L58 35L51 43L43 51L35 58L27 51L19 43L12 35L19 27L27 19Z"/><path d="M35 22L39 27L44 31L48 35L44 39L39 43L35 48L31 43L26 39L22 35L26 31L31 27Z"/></g></svg></div>
+    </div>
+    <button class="cta" id="open">Soltar a teia!</button>
+    <p class="hint">Toque para abrir o convite</p>
+  </section>
+
+  <section class="screen hidden" id="s2">
+    <div class="stage" id="stage">
+      <svg class="halo" viewBox="0 0 150 150" aria-hidden="true"><polygon id="halo" fill="#ffd21f" stroke="#121212" stroke-width="2.5" stroke-linejoin="round"/></svg>
+      <div class="shadow"></div>
+      <img class="boy" id="boy" src="caleb.webp" alt="Caleb vestido de herói" draggable="false">
+      <div class="burst"><svg viewBox="0 0 150 150" aria-hidden="true"><polygon id="star" fill="#ffd21f" stroke="#121212" stroke-width="4" stroke-linejoin="round"/></svg><b>4</b></div>
+      <div class="bubble" id="bubble">Vem pra minha festa!</div>
+    </div>
+    <div class="card in" id="card">
+      <h2 class="name" style="--i:1" id="name">Caleb Davi</h2>
+      <p class="age" style="--i:2">vai fazer 4 aninhos!</p>
+      <p class="msg" style="--i:3" id="msg">Você é meu convidado especial para comemorar esse dia tão importante!</p>
+      <div class="when" style="--i:4">
+        <div class="tile"><small>Segunda-feira</small><strong>21 de dez</strong></div>
+        <div class="tile"><small>Horário</small><strong>18:00</strong></div>
+      </div>
+      <div class="place" style="--i:5"><small>Local da festa</small>Espaço Chapéu de Palha</div>
+      <p class="clockt" style="--i:6">Falta pouco para a missão!</p>
+      <div class="clock" style="--i:7">
+        <div><span id="d">00</span><small>dias</small></div>
+        <div><span id="h">00</span><small>horas</small></div>
+        <div><span id="m">00</span><small>min</small></div>
+        <div><span id="s">00</span><small>seg</small></div>
+      </div>
+      <div class="btns" style="--i:8">
+        <a class="btn wa" id="wa" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#121212" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.3 2.2 2.2 0 0 0 .2-1.3c-.1-.1-.3-.2-.5-.3Z"/></svg>Confirmar presença</a>
+        <a class="btn map" id="map" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#121212" d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7Zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5Z"/></svg>Ver localização</a>
+        <a class="btn cal" id="cal" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#121212" d="M7 2v2H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2h-2V2h-2v2H9V2H7Zm12 8v10H5V10h14Zm-8 2v3H8v2h3v3h2v-3h3v-2h-3v-3h-2Z"/></svg>Salvar na agenda</a>
+      </div>
+    </div>
+    <p class="tip">Toque na tela e solte teia!</p>
+    <button class="replay" id="replay">Ver a abertura de novo</button>
+    <p class="demo">Protótipo: número do WhatsApp de exemplo.</p>
+  </section>
+
+  <canvas id="conf" aria-hidden="true"></canvas>
+  <svg id="fx" aria-hidden="true"></svg>
+  <div class="flash" id="flash"></div>
+</div>
+
+<script>
+{
+  // ====== DADOS DA FESTA (edite aqui) ======
+  const PARTY = {
+    nome: "Caleb Davi",
+    data: "2026-12-21T18:00:00-03:00",
+    fim: "2026-12-21T22:00:00-03:00",
+    local: "Espaço Chapéu de Palha",
+    whats: "5584999999999" // exemplo: troque pelo número da mãe
+  };
+  // ====== IMAGENS DOS HERÓIS (coloque os arquivos e preencha) ======
+  // Ex.: hang: "/img/heroi-pendurado.png", swing: "/img/heroi-balancando.png"
+  // Vazio = usa a mascote Aranhinha.
+  const HEROES = { hang: "", swing: "" };
+
+  const $ = id => document.getElementById(id);
+  const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+  // mascote original: aranhinha heroína de capa
+  const MASCOT = `<svg viewBox="0 0 120 120"><path d="M40 52Q60 40 80 52L96 104Q60 92 24 104Z" fill="#ffd21f" stroke="#121212" stroke-width="3" stroke-linejoin="round"/>
+    <g stroke="#121212" stroke-width="5" stroke-linecap="round" fill="none"><path d="M38 58L16 46L8 30M36 68L10 66L2 76M38 78L16 88L12 104M82 58L104 46L112 30M84 68L110 66L118 76M82 78L104 88L108 104"/></g>
+    <ellipse cx="60" cy="72" rx="26" ry="28" fill="#121212"/><circle cx="60" cy="46" r="22" fill="#121212"/>
+    <ellipse cx="51" cy="44" rx="8" ry="9" fill="#fff"/><ellipse cx="69" cy="44" rx="8" ry="9" fill="#fff"/>
+    <circle cx="52.5" cy="46" r="4" fill="#121212"/><circle cx="70.5" cy="46" r="4" fill="#121212"/><circle cx="54" cy="44" r="1.4" fill="#fff"/><circle cx="72" cy="44" r="1.4" fill="#fff"/>
+    <circle cx="44" cy="55" r="3.5" fill="#ff6b8a"/><circle cx="76" cy="55" r="3.5" fill="#ff6b8a"/>
+    <path d="M52 56Q60 63 68 56" stroke="#fff" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+    <circle cx="60" cy="78" r="9" fill="#d7141f" stroke="#fff" stroke-width="2"/><path d="M57 78h6M60 75v6" stroke="#fff" stroke-width="2" stroke-linecap="round"/></svg>`;
+  const fill = (el, src) => { el.innerHTML = src ? `<img alt="" src="${src.replace(/"/g, "")}">` : MASCOT; };
+  fill($("heroHang").querySelector(".fig"), HEROES.hang);
+  fill($("heroSwing").querySelector(".fig"), HEROES.swing);
+  $("heroHang").classList.add("on");
+
+  // convidado personalizado: ?c=Maria
+  const guest = (new URLSearchParams(location.search).get("c") || "").slice(0, 30);
+  if (guest) {
+    $("hello").textContent = guest + ", você recebeu um convite especial";
+    $("msg").textContent = guest + ", você é meu convidado especial para comemorar esse dia tão importante!";
+  }
+  // nome letra por letra
+  $("name").innerHTML = [...PARTY.nome].map((c, i) => c === " " ? " " : `<span style="--l:${i}">${c}</span>`).join("");
+
+  // links
+  const zap = "Oi! Confirmo presença no aniversário do " + PARTY.nome + "!" + (guest ? " — " + guest : "");
+  $("wa").href = "https://wa.me/" + PARTY.whats + "?text=" + encodeURIComponent(zap);
+  $("map").href = "https://www.google.com/maps/search/?api=1&query=" + encodeURIComponent(PARTY.local);
+  const gfmt = s => new Date(s).toISOString().replace(/[-:]/g, "").replace(/\.\d{3}/, "");
+  $("cal").href = "https://calendar.google.com/calendar/render?action=TEMPLATE&text=" + encodeURIComponent("Aniversário do " + PARTY.nome) +
+    "&dates=" + gfmt(PARTY.data) + "/" + gfmt(PARTY.fim) + "&location=" + encodeURIComponent(PARTY.local);
+
+  // estrela de quadrinho
+  const pts = [];
+  for (let i = 0; i < 28; i++) { const a = i / 28 * Math.PI * 2, r = i % 2 ? 52 : 72; pts.push((75 + Math.cos(a) * r).toFixed(1) + "," + (75 + Math.sin(a) * r).toFixed(1)); }
+  $("star").setAttribute("points", pts.join(" "));
+  const hp = [];
+  for (let i = 0; i < 40; i++) { const a = i / 40 * Math.PI * 2, r = i % 2 ? 54 : 74; hp.push((75 + Math.cos(a) * r).toFixed(1) + "," + (75 + Math.sin(a) * r).toFixed(1)); }
+  $("halo").setAttribute("points", hp.join(" "));
+
+  // cidade à noite
+  let city = "", x = 0, seed = 7;
+  const rnd = () => (seed = (seed * 9301 + 49297) % 233280) / 233280;
+  while (x < 460) {
+    const w = 34 + rnd() * 40, h = 60 + rnd() * 120, y = 200 - h;
+    city += `<rect x="${x}" y="${y}" width="${w}" height="${h}" fill="#0a1440"/>`;
+    for (let wy = y + 12; wy < 190; wy += 16) for (let wx = x + 7; wx < x + w - 8; wx += 12)
+      if (rnd() > .62) city += `<rect x="${wx.toFixed(0)}" y="${wy.toFixed(0)}" width="5" height="7" fill="#ffd21f" opacity=".8"/>`;
+    x += w + 2;
+  }
+  $("city").innerHTML = city;
+
+  // contagem regressiva (segundos dão um "pulo")
+  const target = new Date(PARTY.data).getTime();
+  const pad = n => String(n).padStart(2, "0");
+  const tick = () => {
+    let t = Math.max(0, target - Date.now()) / 1000;
+    const d = Math.floor(t / 86400); t -= d * 86400;
+    const h = Math.floor(t / 3600); t -= h * 3600;
+    const m = Math.floor(t / 60), s = Math.floor(t - m * 60);
+    $("d").textContent = pad(d); $("h").textContent = pad(h); $("m").textContent = pad(m); $("s").textContent = pad(s);
+    if (!reduce && $("s").animate) $("s").animate([{ transform: "scale(1.3)" }, { transform: "scale(1)" }], { duration: 300, easing: "ease-out" });
+  };
+  tick(); setInterval(tick, 1000);
+
+  // ====== SOM (sintetizado, sem arquivo) ======
+  let muted = false, ac = null;
+  const audio = () => { try { ac = ac || new (window.AudioContext || window.webkitAudioContext)(); if (ac.state === "suspended") ac.resume(); return ac; } catch (e) { return null; } };
+  function thwip() {
+    const a = !muted && audio(); if (!a) return;
+    const t = a.currentTime, len = .2, buf = a.createBuffer(1, a.sampleRate * len, a.sampleRate), d = buf.getChannelData(0);
+    for (let i = 0; i < d.length; i++) d[i] = (Math.random() * 2 - 1) * (1 - i / d.length) ** 2;
+    const src = a.createBufferSource(), f = a.createBiquadFilter(), g = a.createGain();
+    src.buffer = buf; f.type = "bandpass"; f.Q.value = 5;
+    f.frequency.setValueAtTime(3500, t); f.frequency.exponentialRampToValueAtTime(450, t + len);
+    g.gain.value = 1.2; src.connect(f).connect(g).connect(a.destination); src.start(t);
+  }
+  function tada() {
+    const a = !muted && audio(); if (!a) return;
+    [523, 659, 784, 1047].forEach((fr, i) => {
+      const o = a.createOscillator(), g = a.createGain(), t = a.currentTime + i * .09;
+      o.type = "triangle"; o.frequency.value = fr;
+      g.gain.setValueAtTime(.0001, t); g.gain.exponentialRampToValueAtTime(.25, t + .02); g.gain.exponentialRampToValueAtTime(.0001, t + .45);
+      o.connect(g).connect(a.destination); o.start(t); o.stop(t + .5);
+    });
+  }
+  function boomSnd() {
+    const a = !muted && audio(); if (!a) return;
+    const o = a.createOscillator(), g = a.createGain(), t = a.currentTime;
+    o.type = "sine"; o.frequency.setValueAtTime(180, t); o.frequency.exponentialRampToValueAtTime(40, t + .4);
+    g.gain.setValueAtTime(.6, t); g.gain.exponentialRampToValueAtTime(.0001, t + .45);
+    o.connect(g).connect(a.destination); o.start(t); o.stop(t + .5);
+  }
+  $("snd").addEventListener("click", e => {
+    e.stopPropagation(); muted = !muted;
+    $("snd").setAttribute("aria-pressed", String(!muted));
+    $("snd").setAttribute("aria-label", muted ? "Som desligado" : "Som ligado");
+  });
+
+  // ====== ONOMATOPEIAS ======
+  function boom(text, x, y, big) {
+    const b = document.createElement("div");
+    b.className = "boom" + (big ? " big" : ""); b.textContent = text;
+    b.style.left = x + "px"; b.style.top = y + "px"; b.style.setProperty("--r", (Math.random() * 30 - 15).toFixed(0) + "deg");
+    document.body.appendChild(b); setTimeout(() => b.remove(), 900);
+  }
+
+  // ====== CONFETE ======
+  const cv = $("conf"), cx2 = cv.getContext("2d");
+  let parts = [], raf = 0;
+  function confetti() {
+    cv.width = innerWidth * devicePixelRatio; cv.height = innerHeight * devicePixelRatio;
+    cx2.setTransform(devicePixelRatio, 0, 0, devicePixelRatio, 0, 0);
+    const cols = ["#d7141f", "#0f2a8a", "#ffd21f", "#ffffff", "#2f6bff"];
+    for (let i = 0; i < 160; i++) parts.push({
+      x: innerWidth / 2, y: innerHeight * .4, vx: (Math.random() - .5) * 16, vy: -Math.random() * 15 - 4,
+      s: 6 + Math.random() * 8, r: Math.random() * 6, vr: (Math.random() - .5) * .4, c: cols[i % cols.length], round: i % 3 === 0, life: 0
+    });
+    if (!raf) loop();
+  }
+  function loop() {
+    cx2.clearRect(0, 0, innerWidth, innerHeight);
+    parts.forEach(p => {
+      p.vy += .38; p.vx *= .985; p.x += p.vx; p.y += p.vy; p.r += p.vr; p.life++;
+      cx2.save(); cx2.translate(p.x, p.y); cx2.rotate(p.r); cx2.fillStyle = p.c; cx2.strokeStyle = "#121212"; cx2.lineWidth = 1.5;
+      if (p.round) { cx2.beginPath(); cx2.arc(0, 0, p.s / 2, 0, 7); cx2.fill(); cx2.stroke(); }
+      else { cx2.fillRect(-p.s / 2, -p.s / 4, p.s, p.s / 2); cx2.strokeRect(-p.s / 2, -p.s / 4, p.s, p.s / 2); }
+      cx2.restore();
+    });
+    parts = parts.filter(p => p.y < innerHeight + 40 && p.life < 400);
+    raf = parts.length ? requestAnimationFrame(loop) : (cx2.clearRect(0, 0, innerWidth, innerHeight), 0);
+  }
+
+  // ====== TEIA DISPARADA QUE RASGA ======
+  const fx = $("fx");
+  function buildWeb() {
+    const W = innerWidth, H = innerHeight, er = $("env").getBoundingClientRect();
+    const cx = er.left + er.width / 2, cy = er.top + er.height / 2;
+    const R = Math.hypot(W, H), N = 14, spokes = [], rings = [];
+    const ang = [...Array(N)].map((_, i) => i / N * Math.PI * 2 + Math.sin(i * 3.1) * .08);
+    ang.forEach((a, i) => spokes.push(`<path pathLength="1" stroke-width="3" style="transition-delay:${i * 22}ms" d="M${cx} ${cy}L${cx + Math.cos(a) * R} ${cy + Math.sin(a) * R}"/>`));
+    let k = 0;
+    for (let r = 26; r < R * .85; r *= 1.42, k++) {
+      let d = "";
+      ang.forEach((a, i) => {
+        const b = ang[(i + 1) % N] + (i === N - 1 ? Math.PI * 2 : 0), mid = (a + b) / 2;
+        const p1 = [cx + Math.cos(a) * r, cy + Math.sin(a) * r], p2 = [cx + Math.cos(b) * r, cy + Math.sin(b) * r];
+        const c = [cx + Math.cos(mid) * r * .84, cy + Math.sin(mid) * r * .84];
+        d += (i ? "" : `M${p1[0].toFixed(1)} ${p1[1].toFixed(1)}`) + `Q${c[0].toFixed(1)} ${c[1].toFixed(1)} ${p2[0].toFixed(1)} ${p2[1].toFixed(1)}`;
+      });
+      rings.push(`<path pathLength="1" stroke-width="2.2" style="transition-delay:${380 + k * 70}ms" d="${d}"/>`);
+    }
+    const corners = [[0, 0], [W, 0], [0, H], [W, H]];
+    const shots = corners.map(([sx, sy]) => `<path pathLength="1" stroke-width="4" d="M${sx} ${sy}L${cx} ${cy}"/>`).join("");
+    const web = `<g>${spokes.join("")}${rings.join("")}</g>`;
+    fx.setAttribute("viewBox", `0 0 ${W} ${H}`);
+    fx.innerHTML = `<defs><clipPath id="cl"><rect width="${cx}" height="${H}"/></clipPath><clipPath id="cr"><rect x="${cx}" width="${W - cx}" height="${H}"/></clipPath></defs>
+      <g class="shots" id="shots">${shots}</g>
+      <g class="half" id="hl" clip-path="url(#cl)" style="transform-origin:${cx}px ${cy}px">${web}</g>
+      <g class="half" id="hr" clip-path="url(#cr)" style="transform-origin:${cx}px ${cy}px">${web}</g>`;
+    return { W, H, cx, cy };
+  }
+
+  const show2 = () => {
+    $("s1").classList.add("hidden"); $("s2").classList.remove("hidden");
+    $("heroHang").classList.add("hidden");
+    $("card").classList.remove("show"); void $("card").offsetWidth; $("card").classList.add("show");
+    const st = $("stage"); st.classList.remove("on"); void st.offsetWidth; st.classList.add("on");
+    scrollTo(0, 0);
+  };
+  // aterrissagem do herói (sincronizada com o CSS: .3s de espera + .7s de queda)
+  function landing() {
+    const app = $("app"); app.classList.remove("quake"); void app.offsetWidth; app.classList.add("quake");
+    const r = $("boy").getBoundingClientRect();
+    boom("BUM!", r.left + r.width / 2, r.bottom - 20, true);
+    boomSnd(); confetti(); tada();
+    try { navigator.vibrate && navigator.vibrate(120); } catch (e) {}
+  }
+
+  let busy = false;
+  function shoot() {
+    if (busy) return; busy = true;
+    audio();
+    try { navigator.vibrate && navigator.vibrate([30, 60, 30, 60, 120]); } catch (e) {}
+    if (reduce) { show2(); busy = false; return; }
+    $("env").classList.add("shake");
+    const { W, H, cx, cy } = buildWeb();
+    const shotEls = [...fx.querySelectorAll("#shots path")];
+    const words = ["THWIP!", "THWIP!", "ZIP!", "THWIP!"], spots = [[.25, .18], [.75, .18], [.25, .8], [.75, .8]];
+    shotEls.forEach((p, i) => setTimeout(() => {
+      p.style.strokeDashoffset = 0; thwip(); boom(words[i], W * spots[i][0], H * spots[i][1]);
+    }, 60 + i * 150));
+    setTimeout(() => {
+      fx.querySelectorAll(".half").forEach(g => g.classList.add("go"));
+      fx.querySelectorAll(".half path").forEach(p => p.style.strokeDashoffset = 0);
+      thwip();
+    }, 700);
+    setTimeout(() => { $("flash").style.opacity = .95; boomSnd(); }, 1750);
+    setTimeout(() => {
+      $("flash").style.opacity = 0; show2();
+      const app = $("app"); app.classList.remove("quake"); void app.offsetWidth; app.classList.add("quake");
+      boom("POW!", W / 2, H * .3, true);
+      $("shots").style.opacity = 0;
+      $("hl").style.transform = `translateX(${-W}px) rotate(-16deg)`; $("hl").style.opacity = 0;
+      $("hr").style.transform = `translateX(${W}px) rotate(16deg)`; $("hr").style.opacity = 0;
+    }, 1900);
+    setTimeout(landing, 2900);
+    setTimeout(() => { fx.innerHTML = ""; $("env").classList.remove("shake"); }, 2900);
+    setTimeout(() => { busy = false; }, 3300);
+  }
+
+  // ====== TOQUE NA TELA = SOLTA TEIA ======
+  const mini = `<svg viewBox="-60 -60 120 120"><g fill="none" stroke="#fff" stroke-width="2.5" stroke-linecap="round">
+    ${[...Array(8)].map((_, i) => { const a = i / 8 * Math.PI * 2; return `<path d="M0 0L${(Math.cos(a) * 58).toFixed(1)} ${(Math.sin(a) * 58).toFixed(1)}"/>`; }).join("")}
+    ${[18, 34, 50].map(r => `<polygon points="${[...Array(8)].map((_, i) => { const a = i / 8 * Math.PI * 2; return (Math.cos(a) * r).toFixed(1) + "," + (Math.sin(a) * r).toFixed(1); }).join(" ")}"/>`).join("")}
+  </g></svg>`;
+  const tapWords = ["THWIP!", "ZAP!", "WOW!", "SPLAT!", "BOING!"];
+  let taps = 0;
+  const lines = ["Vou fazer 4 anos!", "Confirma aí, hein!", "Vai ter bolo!", "Vem pra minha festa!", "THWIP!"];
+  $("s2").addEventListener("pointerdown", e => {
+    if (e.target.closest("a,button")) return;
+    if (e.target.closest("#stage")) {
+      const b = $("boy"); b.classList.remove("hop"); void b.offsetWidth; b.classList.add("hop");
+      const bb = $("bubble"); bb.textContent = lines[taps % lines.length];
+      bb.classList.remove("again"); void bb.offsetWidth; bb.classList.add("again");
+    }
+    const w = document.createElement("div"); w.className = "tapweb"; w.innerHTML = mini;
+    w.style.left = e.clientX + "px"; w.style.top = e.clientY + "px";
+    document.body.appendChild(w); setTimeout(() => w.remove(), 950);
+    thwip(); taps++;
+    if (taps % 2 === 1) boom(tapWords[Math.floor(Math.random() * tapWords.length)], e.clientX, e.clientY - 60);
+    const sw = $("heroSwing"); sw.classList.remove("jump"); void sw.offsetWidth; sw.classList.add("jump");
+    if (taps % 6 === 0) { confetti(); tada(); }
+  });
+
+  $("open").addEventListener("click", shoot);
+  $("env").addEventListener("click", shoot);
+  $("env").addEventListener("keydown", e => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); shoot(); } });
+  $("replay").addEventListener("click", () => {
+    $("s2").classList.add("hidden"); $("s1").classList.remove("hidden");
+    $("heroSwing").classList.add("hidden");
+    const hg = $("heroHang"); hg.classList.remove("hidden", "on"); void hg.offsetWidth; hg.classList.add("on");
+    scrollTo(0, 0);
+  });
+}
+</script>
+</body>
+</html>
