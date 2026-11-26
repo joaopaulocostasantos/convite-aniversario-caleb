@@ -191,7 +191,6 @@ body{font:16px/1.5 Nunito,system-ui,sans-serif;color:var(--ink);background:var(-
     </div>
     <p class="tip">Toque na tela e solte teia!</p>
     <button class="replay" id="replay">Ver a abertura de novo</button>
-    <p class="demo">Protótipo: número do WhatsApp de exemplo.</p>
   </section>
 
   <canvas id="conf" aria-hidden="true"></canvas>
@@ -207,7 +206,7 @@ body{font:16px/1.5 Nunito,system-ui,sans-serif;color:var(--ink);background:var(-
     data: "2026-12-21T18:00:00-03:00",
     fim: "2026-12-21T22:00:00-03:00",
     local: "Espaço Chapéu de Palha",
-    whats: "5584999999999" // exemplo: troque pelo número da mãe
+    whats: "5584987750229" // exemplo: troque pelo número da mãe
   };
   // ====== IMAGENS DOS HERÓIS (coloque os arquivos e preencha) ======
   // Ex.: hang: "/img/heroi-pendurado.png", swing: "/img/heroi-balancando.png"
@@ -243,7 +242,7 @@ body{font:16px/1.5 Nunito,system-ui,sans-serif;color:var(--ink);background:var(-
   // links
   const zap = "Oi! Confirmo presença no aniversário do " + PARTY.nome + "!" + (guest ? " — " + guest : "");
   $("wa").href = "https://wa.me/" + PARTY.whats + "?text=" + encodeURIComponent(zap);
-  $("map").href = "https://www.google.com/maps/search/?api=1&query=" + encodeURIComponent(PARTY.local);
+  $("map").href = "https://maps.app.goo.gl/2gPg1NoadoQJ2MJc6";
   const gfmt = s => new Date(s).toISOString().replace(/[-:]/g, "").replace(/\.\d{3}/, "");
   $("cal").href = "https://calendar.google.com/calendar/render?action=TEMPLATE&text=" + encodeURIComponent("Aniversário do " + PARTY.nome) +
     "&dates=" + gfmt(PARTY.data) + "/" + gfmt(PARTY.fim) + "&location=" + encodeURIComponent(PARTY.local);
